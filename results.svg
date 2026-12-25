@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Test R squared by model">
+<rect width="800" height="300" fill="#ffffff"/>
+<text x="20" y="34" font-size="19" font-weight="bold" fill="#14211f">Linear Regression held up against more complex models</text>
+<text x="170" y="79" font-size="15" text-anchor="end" fill="#14211f">Linear Regression</text><rect x="182" y="58" width="522" height="30" fill="#1F6F64"/><text x="712" y="79" font-size="15" fill="#14211f">0.653</text>
+<text x="170" y="121" font-size="15" text-anchor="end" fill="#14211f">Ridge</text><rect x="182" y="100" width="522" height="30" fill="#A9B8B5"/><text x="712" y="121" font-size="15" fill="#14211f">0.653</text>
+<text x="170" y="163" font-size="15" text-anchor="end" fill="#14211f">Gradient Boosting</text><rect x="182" y="142" width="519" height="30" fill="#A9B8B5"/><text x="709" y="163" font-size="15" fill="#14211f">0.649</text>
+<text x="170" y="205" font-size="15" text-anchor="end" fill="#14211f">Random Forest</text><rect x="182" y="184" width="494" height="30" fill="#A9B8B5"/><text x="684" y="205" font-size="15" fill="#14211f">0.618</text>
+<text x="170" y="247" font-size="15" text-anchor="end" fill="#14211f">Lasso</text><rect x="182" y="226" width="486" height="30" fill="#A9B8B5"/><text x="676" y="247" font-size="15" fill="#14211f">0.607</text>
+<text x="182" y="288" font-size="13" fill="#4a5956">Test R² (higher is better)</text></svg>
